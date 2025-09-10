@@ -7,6 +7,8 @@ body{
     background-image: url(images/Hero-bg.png);
     background-repeat: no-repeat;
     text-align: center;
+    width: 100%;
+    background-size: cover;
 }
 .top-of-banner{
     display: flex;
@@ -38,31 +40,18 @@ body{
 .primary-btn:hover{
     background-color: rgb(69, 64, 109);
 }
+.bottom-of-banner{
+    max-width: 55%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 40px 0px 80px 0px;
+}
 .bottom-of-banner h1{
     text-align: center;
     font-family: "Raleway", sans-serif;
-    max-width: 905px;
-    margin: 150px auto 40px;
     font-size: 65px;
     font-weight: bold;
     color: #252432;
-}
-.bottom-of-banner button{
-    margin-bottom: 150px;
-}
-
-@media screen and (max-width: 576px) {
-
-    .top-of-banner h1{
-        font-size: 22px;
-    }
-    .bottom-of-banner h1{
-        margin-top: 80px;
-    }
-    .bottom-of-banner button{
-    margin-top: 30px;
-    }
-
 }
 
 #action-bar{
@@ -88,18 +77,6 @@ body{
 }
 img{
     border-radius: 50px;
-}
-
-@media screen and (max-width: 576px) {
-
-    #action-bar{
-        flex-direction: column; 
-        text-align: center;
-    }
-    .primary-btn{
-        margin-bottom: 25px;
-    }
-
 }
 
 #Productive-user{
@@ -142,15 +119,6 @@ img{
     padding-bottom: 50px;
 }
 
-@media screen and (max-width: 576px) {
-    
-    .Productive-user-report{
-        flex-direction: column;
-        gap: 30px;
-    }
-
-}
-
 #Users-Comment{
     max-width: 1140px;
     margin: 0 auto;
@@ -188,14 +156,6 @@ img{
     color: #B7B7B7;
 }
 
-@media screen and (max-width: 576px){
-
-    .review{
-        flex-direction: column;
-    }
-
-}
-
 #ready-to-focus{
     text-align: center;
     margin-bottom: 80px;
@@ -218,14 +178,6 @@ img{
 }
 .ready-to-focus-desc{
     margin-bottom: 20px;
-}
-
-@media screen and (max-width: 576px) {
-    
-    #ready-to-focus img{
-        width: 100%;
-    }
-
 }
 
 #get-in-touch{
@@ -264,19 +216,8 @@ img{
     font-size: 20px;
 }
 .form-button{
-    margin-top: 20px;
+    margin-top: 10px;
     width: 100%;
-}
-
-@media screen and (max-width: 576px) {
-
-    #get-in-touch{
-        flex-direction: column;
-    }
-    .form input, textarea{
-        width: 90%;
-    }
-    
 }
 
 #bottom{
